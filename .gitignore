@@ -1,0 +1,7 @@
+.pio/
+.vscode/
+*.gcno
+*.gcda
+*.gcov
+coverage/
+coverage.info
