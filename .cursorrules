@@ -1,0 +1,7 @@
+Read AI_CONTEXT.md and STEERING.md before making changes.
+
+Constraints:
+- No heap allocation in hot paths
+- Header-only library
+- Embedded-first (Arduino/ESP32)
+- Rotary encoder input model
