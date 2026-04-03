@@ -150,3 +150,8 @@ src/
 - Native build for testing
 - ESP32 build for deployment
 - Header-only library, no linking required
+
+### Commits
+- Follow semantic commit messages: `feat:`, `fix:`, `build:`, `ci:`, `docs:`, `chore:`, `refactor:`, `test:`
+- Group related changes into a single commit by context
+- Run tests before committing source changes
